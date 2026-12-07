@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eabusham2&#x27;s Apps · AltStore and SideStore source</title>
+  <meta name="description" content="Open-source iPhone apps by Eabusham2: HorizonCamera, TrueCamera, Motion Camera and PocketPilot. Every app is built by GitHub Actions from its public repository and published as an unsigned IPA that AltStore or SideStore signs with your own Apple ID.">
+  <style>
+    :root { color-scheme: light dark; --accent: #D4A72C; }
+    body { font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0 auto; max-width: 720px; padding: 24px 16px 48px; }
+    h1 { margin-bottom: 4px; }
+    .lead { margin-top: 0; opacity: .8; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+    .buttons a, .buttons button { background: var(--accent); border: 0; border-radius: 10px; color: #111; cursor: pointer; font: inherit; font-weight: 600; padding: 10px 14px; text-decoration: none; }
+    code { word-break: break-all; }
+    .app { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+    .app img { border-radius: 14px; flex: none; }
+    .app h3 { margin: 0; }
+    .app p { margin: 2px 0; }
+    .meta { font-size: 14px; opacity: .7; }
+    .links a { color: var(--accent); }
+    footer { font-size: 14px; margin-top: 32px; opacity: .7; }
+  </style>
+</head>
+<body>
+  <h1>Eabusham2&#x27;s Apps</h1>
+  <p class="lead">Native iPhone camera and assistant apps</p>
+  <div class="buttons">
+    <a href="altstore://source?url=https%3A%2F%2Feabusham2.github.io%2Faltsource%2Fapps.json">Add to AltStore</a>
+    <a href="sidestore://source?url=https%3A%2F%2Feabusham2.github.io%2Faltsource%2Fapps.json">Add to SideStore</a>
+    <a href="livecontainer://source?url=https%3A%2F%2Feabusham2.github.io%2Faltsource%2Fapps.json">Add to LiveContainer</a>
+    <button type="button" id="copy">Copy source URL</button>
+  </div>
+  <p>Source URL: <code id="url">https://eabusham2.github.io/altsource/apps.json</code></p>
+  <p>Open-source iPhone apps by Eabusham2: HorizonCamera, TrueCamera, Motion Camera and PocketPilot. Every app is built by GitHub Actions from its public repository and published as an unsigned IPA that AltStore or SideStore signs with your own Apple ID.</p>
+  <section>
+    <h2>Apps</h2>
+      <article class="app">
+        <img src="https://raw.githubusercontent.com/Eabusham2/HorizonCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="" width="64" height="64">
+        <div>
+          <h3>HorizonCamera</h3>
+          <p>360° Horizon Lock and Zoom Lock camera</p>
+          <p class="meta">Version 1.0.0 (62) · iOS 17.0+ · 0.9 MB</p>
+          <p class="links"><a href="https://github.com/Eabusham2/HorizonCamera/releases/download/build-62-275dacd7/HorizonCamera-unsigned.ipa">Download IPA</a> · <a href="https://github.com/Eabusham2/HorizonCamera">Source code</a></p>
+        </div>
+      </article>
+      <article class="app">
+        <img src="https://raw.githubusercontent.com/Eabusham2/TrueCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="" width="64" height="64">
+        <div>
+          <h3>TrueCamera</h3>
+          <p>On-device AI that sets real camera controls</p>
+          <p class="meta">Version 0.1.0 (11) · iOS 17.0+ · 1.1 MB</p>
+          <p class="links"><a href="https://github.com/Eabusham2/TrueCamera/releases/download/build-11-5fae68f1/TrueCamera-unsigned.ipa">Download IPA</a> · <a href="https://github.com/Eabusham2/TrueCamera">Source code</a></p>
+        </div>
+      </article>
+      <article class="app">
+        <img src="https://raw.githubusercontent.com/Eabusham2/MotionCamera/main/MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="" width="64" height="64">
+        <div>
+          <h3>Motion Camera</h3>
+          <p>Records clips when it sees movement</p>
+          <p class="meta">Version 1.0.0 (4) · iOS 17.0+ · 0.2 MB</p>
+          <p class="links"><a href="https://github.com/Eabusham2/MotionCamera/releases/download/v1.0.0/MotionCamera-unsigned.ipa">Download IPA</a> · <a href="https://github.com/Eabusham2/MotionCamera">Source code</a></p>
+        </div>
+      </article>
+      <article class="app">
+        <img src="https://raw.githubusercontent.com/Eabusham2/PocketPilot/main/PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="" width="64" height="64">
+        <div>
+          <h3>PocketPilot</h3>
+          <p>On-device assistant with real iPhone tools</p>
+          <p class="meta">Version 1.0.0 (2) · iOS 26.0+ · 0.6 MB</p>
+          <p class="links"><a href="https://github.com/Eabusham2/PocketPilot/releases/download/v1.0.0/PocketPilot-unsigned.ipa">Download IPA</a> · <a href="https://github.com/Eabusham2/PocketPilot">Source code</a></p>
+        </div>
+      </article>
+  </section>
+  <footer>
+    Updated automatically from each app's GitHub releases. Source for this page:
+    <a href="https://github.com/Eabusham2/altsource">github.com/Eabusham2/altsource</a>.
+  </footer>
+  <script>
+    document.getElementById("copy").addEventListener("click", async (event) => {
+      try {
+        await navigator.clipboard.writeText(document.getElementById("url").textContent);
+        event.target.textContent = "Copied";
+      } catch (error) {
+        event.target.textContent = "Copy failed";
+      }
+    });
+  </script>
+</body>
+</html>

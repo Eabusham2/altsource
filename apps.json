@@ -1,0 +1,204 @@
+{
+  "name": "Eabusham2's Apps",
+  "identifier": "io.github.eabusham2.altsource",
+  "subtitle": "Native iPhone camera and assistant apps",
+  "description": "Open-source iPhone apps by Eabusham2: HorizonCamera, TrueCamera, Motion Camera and PocketPilot. Every app is built by GitHub Actions from its public repository and published as an unsigned IPA that AltStore or SideStore signs with your own Apple ID.",
+  "website": "https://eabusham2.github.io/altsource/",
+  "sourceURL": "https://eabusham2.github.io/altsource/apps.json",
+  "tintColor": "#D4A72C",
+  "featuredApps": [
+    "app.eyad.HorizonCamera",
+    "app.eyad.TrueCamera"
+  ],
+  "apps": [
+    {
+      "name": "HorizonCamera",
+      "bundleIdentifier": "app.eyad.HorizonCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "360° Horizon Lock and Zoom Lock camera",
+      "localizedDescription": "A native Swift / SwiftUI iPhone camera built on AVFoundation, Core Motion, Vision, Core Image and Metal.\n\n• Horizon Lock keeps your shot level through full phone rolls, up to 360°.\n• Zoom Lock holds the zoomed framing in place while you move the phone.\n• Action stabilization, Dual Capture, Pano, Spatial, Cinematic, Slo-mo and Time-lapse where your iPhone supports them.\n• ProRAW, Bayer RAW, ProRes and Live Photos keep their native originals.\n\nNo analytics, ads or cloud processing. Source: https://github.com/Eabusham2/HorizonCamera",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/HorizonCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#D4A72C",
+      "category": "photo-video",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture photos and videos with Horizon Lock and frame-position Zoom Lock.",
+          "NSLocationWhenInUseUsageDescription": "Add your current location to photo and video metadata. You can turn Location metadata off in camera settings.",
+          "NSMicrophoneUsageDescription": "Record microphone audio with your videos. Silent recording works without access.",
+          "NSMotionUsageDescription": "Use gravity and rotation measurements to keep your recorded horizon level.",
+          "NSPhotoLibraryAddUsageDescription": "Save captured photos and videos to Apple Photos.",
+          "NSPhotoLibraryUsageDescription": "Show your camera library alongside captures made in Horizon."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "62",
+          "date": "2026-11-12T17:59:27Z",
+          "localizedDescription": "HorizonCamera 1.0 · build 62\n\nNative Swift camera with sensor-driven Horizon Lock and edge-limited floating-frame Zoom Lock.",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-62-275dacd7/HorizonCamera-unsigned.ipa",
+          "size": 897791,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "56",
+          "date": "2026-11-04T17:54:25Z",
+          "localizedDescription": "HorizonCamera 1.0 · build 56\n\nNative Swift camera with sensor-driven Horizon Lock and edge-limited floating-frame Zoom Lock.",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-56-6b7cf4e4/HorizonCamera-unsigned.ipa",
+          "size": 818941,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "54",
+          "date": "2026-11-04T17:30:35Z",
+          "localizedDescription": "HorizonCamera 1.0 · build 54\n\nNative Swift camera with sensor-driven Horizon Lock and edge-limited floating-frame Zoom Lock.",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-54-fdee6f08/HorizonCamera-unsigned.ipa",
+          "size": 818943,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "53",
+          "date": "2026-09-16T03:57:41Z",
+          "localizedDescription": "HorizonCamera 1.0 · build 53\n\nNative Swift camera with sensor-driven Horizon Lock and subject-tracked, off-center Zoom Lock.",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-53-815d5593/HorizonCamera-unsigned.ipa",
+          "size": 819909,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "35",
+          "date": "2026-09-13T03:15:49Z",
+          "localizedDescription": "HorizonCamera 1.0 · build 35\n\nNative Swift camera with sensor-driven Horizon Lock and subject-tracked, off-center Zoom Lock.",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-35-206b3595/HorizonCamera-unsigned.ipa",
+          "size": 778579,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-11-12T17:59:27Z",
+      "versionDescription": "HorizonCamera 1.0 · build 62\n\nNative Swift camera with sensor-driven Horizon Lock and edge-limited floating-frame Zoom Lock.",
+      "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-62-275dacd7/HorizonCamera-unsigned.ipa",
+      "size": 897791
+    },
+    {
+      "name": "TrueCamera",
+      "bundleIdentifier": "app.eyad.TrueCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "On-device AI that sets real camera controls",
+      "localizedDescription": "A native iPhone camera that uses Apple's on-device Vision models to set real ISO, shutter, focus and white balance, with independent manual overrides.\n\n• One shutter captures maximum-quality RAW plus a Live Photo.\n• AI, camera or manual control per setting: exposure, focus and white balance.\n• Geometric stabilization. No generated image content, and images are never uploaded.\n\nSource: https://github.com/Eabusham2/TrueCamera",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/TrueCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#C49A3A",
+      "category": "photo-video",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture original RAW, Live Photos and video. On-device AI analyzes the preview to adjust real camera controls; images are never uploaded.",
+          "NSLocationWhenInUseUsageDescription": "Add your current location to photo and video metadata. You can turn Location metadata off in camera settings.",
+          "NSMicrophoneUsageDescription": "Record microphone audio with your videos. Silent recording works without access.",
+          "NSMotionUsageDescription": "Use gravity and rotation measurements to keep your recorded horizon level.",
+          "NSPhotoLibraryAddUsageDescription": "Save captured photos and videos to Apple Photos.",
+          "NSPhotoLibraryUsageDescription": "Access your photo library and save original captures from TrueCamera."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "11",
+          "date": "2026-11-12T18:13:24Z",
+          "localizedDescription": "TrueCamera 0.1.0 · build 11\n\nNative iPhone camera with on-device neural scene analysis controlling real capture settings, lossless RAW + Live Photo pairs, and geometric stabilization.",
+          "downloadURL": "https://github.com/Eabusham2/TrueCamera/releases/download/build-11-5fae68f1/TrueCamera-unsigned.ipa",
+          "size": 1050167,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "10",
+          "date": "2026-11-12T17:50:12Z",
+          "localizedDescription": "TrueCamera 0.1.0 · build 10\n\nNative iPhone camera with on-device neural scene analysis controlling real capture settings, lossless RAW + Live Photo pairs, and geometric stabilization.",
+          "downloadURL": "https://github.com/Eabusham2/TrueCamera/releases/download/build-10-b209f265/TrueCamera-unsigned.ipa",
+          "size": 1044712,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-11-12T18:13:24Z",
+      "versionDescription": "TrueCamera 0.1.0 · build 11\n\nNative iPhone camera with on-device neural scene analysis controlling real capture settings, lossless RAW + Live Photo pairs, and geometric stabilization.",
+      "downloadURL": "https://github.com/Eabusham2/TrueCamera/releases/download/build-11-5fae68f1/TrueCamera-unsigned.ipa",
+      "size": 1050167
+    },
+    {
+      "name": "Motion Camera",
+      "bundleIdentifier": "com.eyad.MotionCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "Records clips when it sees movement",
+      "localizedDescription": "Turn an iPhone or iPad into a motion-triggered camera. Sustained movement starts a silent video clip, and recording stops after a quiet period you choose.\n\n• Plain frame comparison with grain and lighting rejection. No AI or object detection.\n• Adjustable sensitivity, minimum moving area and confirmation time.\n• Clips stay on the device; save any of them to Photos.\n\nKeep the app open while monitoring. Source: https://github.com/Eabusham2/MotionCamera",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/MotionCamera/main/MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2FD8A0",
+      "category": "photo-video",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Motion Camera uses your selected camera to detect sustained movement and save video clips on this device.",
+          "NSPhotoLibraryAddUsageDescription": "Save a motion clip to Photos when you choose Save to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "4",
+          "date": "2026-12-05T07:50:17Z",
+          "localizedDescription": "Motion Camera v1.0.0\n\n## Motion Camera",
+          "downloadURL": "https://github.com/Eabusham2/MotionCamera/releases/download/v1.0.0/MotionCamera-unsigned.ipa",
+          "size": 249040,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-05T07:50:17Z",
+      "versionDescription": "Motion Camera v1.0.0\n\n## Motion Camera",
+      "downloadURL": "https://github.com/Eabusham2/MotionCamera/releases/download/v1.0.0/MotionCamera-unsigned.ipa",
+      "size": 249040
+    },
+    {
+      "name": "PocketPilot",
+      "bundleIdentifier": "com.eyad.pocketpilot",
+      "developerName": "Eabusham2",
+      "subtitle": "On-device assistant with real iPhone tools",
+      "localizedDescription": "An iPhone assistant powered by Apple Foundation Models. It runs on the device, with no cloud model or API key.\n\n• Calendar, reminders, AlarmKit timers with a Live Activity, notifications and location alerts.\n• A private text workspace and a small JavaScript calculation sandbox.\n• Runs Shortcuts you register, so it can reach Notes and other apps.\n\nNeeds iOS 26 and a device with Apple Intelligence for the assistant; the Tools tab works without it. Source: https://github.com/Eabusham2/PocketPilot",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/PocketPilot/main/PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3CC8A8",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "PocketPilot creates system timers that can alert you when the app is closed.",
+          "NSCalendarsFullAccessUsageDescription": "PocketPilot reads your events when you ask about your calendar and creates events after you approve the details.",
+          "NSLocationWhenInUseUsageDescription": "PocketPilot uses your location when requested and lets iOS deliver place alerts you approve. It does not track other people.",
+          "NSRemindersFullAccessUsageDescription": "PocketPilot reads your reminders and, after your approval, creates or completes the reminders you request."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-05T10:55:56Z",
+          "localizedDescription": "PocketPilot 1.0.0\n\n# PocketPilot 1.0.0",
+          "downloadURL": "https://github.com/Eabusham2/PocketPilot/releases/download/v1.0.0/PocketPilot-unsigned.ipa",
+          "size": 649388,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-05T10:55:56Z",
+      "versionDescription": "PocketPilot 1.0.0\n\n# PocketPilot 1.0.0",
+      "downloadURL": "https://github.com/Eabusham2/PocketPilot/releases/download/v1.0.0/PocketPilot-unsigned.ipa",
+      "size": 649388
+    }
+  ],
+  "news": [],
+  "iconURL": "https://raw.githubusercontent.com/Eabusham2/HorizonCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+}
