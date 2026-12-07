@@ -1,0 +1,67 @@
+name: Update source and deploy Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Every 6 hours: new GitHub releases of the apps show up in AltStore/SideStore.
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        uses: actions/checkout@v5
+
+      - name: Build apps.json and index.html from the latest releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_source.py
+
+      - name: Commit the updated source
+        run: |
+          set -euo pipefail
+          git add apps.json index.html
+          if git diff --cached --quiet; then
+            echo "Source unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update source from the latest app releases"
+          git push
+
+      - name: Prepare the Pages site
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp apps.json index.html _site/
+          touch _site/.nojekyll
+
+      - name: Upload the Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

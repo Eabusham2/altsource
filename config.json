@@ -1,0 +1,64 @@
+{
+  "source": {
+    "name": "Eabusham2's Apps",
+    "identifier": "io.github.eabusham2.altsource",
+    "subtitle": "Native iPhone camera and assistant apps",
+    "description": "Open-source iPhone apps by Eabusham2: HorizonCamera, TrueCamera, Motion Camera and PocketPilot. Every app is built by GitHub Actions from its public repository and published as an unsigned IPA that AltStore or SideStore signs with your own Apple ID.",
+    "website": "https://eabusham2.github.io/altsource/",
+    "sourceURL": "https://eabusham2.github.io/altsource/apps.json",
+    "tintColor": "#D4A72C",
+    "developerName": "Eabusham2",
+    "featuredApps": ["app.eyad.HorizonCamera", "app.eyad.TrueCamera"]
+  },
+  "maxVersionsPerApp": 5,
+  "apps": [
+    {
+      "repo": "Eabusham2/HorizonCamera",
+      "assetPattern": "-unsigned\\.ipa$",
+      "includePrereleases": true,
+      "name": "HorizonCamera",
+      "bundleIdentifier": "app.eyad.HorizonCamera",
+      "subtitle": "360° Horizon Lock and Zoom Lock camera",
+      "localizedDescription": "A native Swift / SwiftUI iPhone camera built on AVFoundation, Core Motion, Vision, Core Image and Metal.\n\n• Horizon Lock keeps your shot level through full phone rolls, up to 360°.\n• Zoom Lock holds the zoomed framing in place while you move the phone.\n• Action stabilization, Dual Capture, Pano, Spatial, Cinematic, Slo-mo and Time-lapse where your iPhone supports them.\n• ProRAW, Bayer RAW, ProRes and Live Photos keep their native originals.\n\nNo analytics, ads or cloud processing. Source: https://github.com/Eabusham2/HorizonCamera",
+      "iconPath": "App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#D4A72C",
+      "category": "photo-video"
+    },
+    {
+      "repo": "Eabusham2/TrueCamera",
+      "assetPattern": "-unsigned\\.ipa$",
+      "includePrereleases": true,
+      "name": "TrueCamera",
+      "bundleIdentifier": "app.eyad.TrueCamera",
+      "subtitle": "On-device AI that sets real camera controls",
+      "localizedDescription": "A native iPhone camera that uses Apple's on-device Vision models to set real ISO, shutter, focus and white balance, with independent manual overrides.\n\n• One shutter captures maximum-quality RAW plus a Live Photo.\n• AI, camera or manual control per setting: exposure, focus and white balance.\n• Geometric stabilization. No generated image content, and images are never uploaded.\n\nSource: https://github.com/Eabusham2/TrueCamera",
+      "iconPath": "App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#C49A3A",
+      "category": "photo-video"
+    },
+    {
+      "repo": "Eabusham2/MotionCamera",
+      "assetPattern": "-unsigned\\.ipa$",
+      "includePrereleases": false,
+      "name": "Motion Camera",
+      "bundleIdentifier": "com.eyad.MotionCamera",
+      "subtitle": "Records clips when it sees movement",
+      "localizedDescription": "Turn an iPhone or iPad into a motion-triggered camera. Sustained movement starts a silent video clip, and recording stops after a quiet period you choose.\n\n• Plain frame comparison with grain and lighting rejection. No AI or object detection.\n• Adjustable sensitivity, minimum moving area and confirmation time.\n• Clips stay on the device; save any of them to Photos.\n\nKeep the app open while monitoring. Source: https://github.com/Eabusham2/MotionCamera",
+      "iconPath": "MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2FD8A0",
+      "category": "photo-video"
+    },
+    {
+      "repo": "Eabusham2/PocketPilot",
+      "assetPattern": "-unsigned\\.ipa$",
+      "includePrereleases": false,
+      "name": "PocketPilot",
+      "bundleIdentifier": "com.eyad.pocketpilot",
+      "subtitle": "On-device assistant with real iPhone tools",
+      "localizedDescription": "An iPhone assistant powered by Apple Foundation Models. It runs on the device, with no cloud model or API key.\n\n• Calendar, reminders, AlarmKit timers with a Live Activity, notifications and location alerts.\n• A private text workspace and a small JavaScript calculation sandbox.\n• Runs Shortcuts you register, so it can reach Notes and other apps.\n\nNeeds iOS 26 and a device with Apple Intelligence for the assistant; the Tools tab works without it. Source: https://github.com/Eabusham2/PocketPilot",
+      "iconPath": "PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3CC8A8",
+      "category": "utilities"
+    }
+  ]
+}
